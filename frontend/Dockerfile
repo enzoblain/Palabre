@@ -2,7 +2,7 @@
 # /api on to the backend, so the page and the API share one address
 
 # The built files are the same on every architecture: build them once, natively
-FROM --platform=$BUILDPLATFORM node:22-slim@sha256:be979e5523c76fa4d5ca4ebd3099078f220aa47ec39c48ad5b5df9314debd6eb AS build
+FROM --platform=$BUILDPLATFORM node:22-slim@sha256:bb1bfa8eeb0ecbb463fc52f1b689d147b73f53cc57ab6cf0d22eb27504e27070 AS build
 # Built from the repo root: ../shared (API types) sits next to frontend/
 WORKDIR /web/frontend
 COPY frontend/package.json frontend/package-lock.json ./
