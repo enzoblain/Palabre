@@ -1,6 +1,6 @@
 services:
   db:
-    image: postgres:16-alpine@sha256:f2f98726820d0342055351c6e9d36e705f5bfffb3dd53ff556325114b08afb6d
+    image: postgres:16-alpine@sha256:e7642ac3e515e24afb33f63eb6a21f3326e4c0ae6110129f5ef206ee48502c93
     restart: unless-stopped
     environment:
       POSTGRES_USER: ${POSTGRES_USER:-palabre}
@@ -69,7 +69,7 @@ services:
     # It only sees new images under a moving tag (PALABRE_VERSION=latest), so turning it on
     # means trusting whatever is published there. It also holds the Docker socket, which is
     # root on the host: see docs/install.md.
-    image: docker:28-cli@sha256:625d9431a9f54c5a2bc90f24f0e1c3d55b1349fd857dd85035f98c2c9acbdd4d
+    image: docker:29-cli@sha256:cc8dfc3346c62e18fef4a763004e6a4a09edbe23c2796b5a531bc416fea27439
     profiles: [autoupdate]
     restart: unless-stopped
     volumes:
